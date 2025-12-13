@@ -72,6 +72,7 @@ export default function RootLayout({
     <html lang="ru" suppressHydrationWarning>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        suppressHydrationWarning
       >
         <script
           dangerouslySetInnerHTML={{
